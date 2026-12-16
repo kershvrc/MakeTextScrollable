@@ -83,4 +83,4 @@ Generates a ready-to-use announcement board prefab: flat background panel, heade
 
 ## License
 
-Use it in your own worlds. No attribution required, but appreciated.
+MIT
