@@ -1,0 +1,36 @@
+{
+    "name":  "KershVRC.MakeTextScrollable.Editor",
+    "rootNamespace":  "KershVRC.MakeTextScrollable.Editor",
+    "references":  [
+                       "KershVRC.MakeTextScrollable",
+                       "VRC.SDK3",
+                       "VRC.SDK3.Editor",
+                       "VRC.SDKBase",
+                       "VRC.SDKBase.Editor",
+                       "VRC.Udon",
+                       "VRC.Udon.Editor",
+                       "UdonSharp.Runtime",
+                       "UdonSharp.Editor",
+                       "Unity.TextMeshPro",
+                       "VRC.Udon.Serialization.OdinSerializer"
+                   ],
+    "includePlatforms":  [
+                             "Editor"
+                         ],
+    "excludePlatforms":  [
+
+                         ],
+    "allowUnsafeCode":  false,
+    "overrideReferences":  false,
+    "precompiledReferences":  [
+
+                              ],
+    "autoReferenced":  true,
+    "defineConstraints":  [
+
+                          ],
+    "versionDefines":  [
+
+                       ],
+    "noEngineReferences":  false
+}

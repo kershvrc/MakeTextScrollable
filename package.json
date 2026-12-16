@@ -1,0 +1,15 @@
+{
+    "name":  "com.kershvrc.maketextscrollable",
+    "displayName":  "MakeTextScrollable",
+    "version":  "0.0.1",
+    "unity":  "2022.3",
+    "description":  "MakeTextScrollable tool for VRChat.",
+    "url":  "https://github.com/kershvrc/MakeTextScrollable/releases/download/0.0.1/com.kershvrc.maketextscrollable-0.0.1.zip",
+    "author":  {
+                   "name":  "kershvrc",
+                   "url":  "https://github.com/kershvrc"
+               },
+    "vpmDependencies":  {
+                            "com.vrchat.worlds":  "\u003e=3.5.0"
+                        }
+}

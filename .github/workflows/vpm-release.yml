@@ -1,0 +1,22 @@
+name: Build VPM Package Release
+on:
+  push:
+    branches: [main, testing]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          echo "name=$(node -p "require('./package.json').name")" >> $GITHUB_OUTPUT
+          echo "version=$(node -p "require('./package.json').version")" >> $GITHUB_OUTPUT
+      - run: mkdir -p dist && zip -r "dist/${{ steps.p.outputs.name }}-${{ steps.p.outputs.version }}.zip" . -x ".git/*" ".github/*" "dist/*"
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.p.outputs.version }}
+          files: |
+            dist/*.zip
+            package.json
